@@ -1,6 +1,6 @@
 # IoT-Based Advanced Transport Management and Safety System
 
-![Hardware Diagram]([docs/images/Hardware.png](https://github.com/jewel3g/IoT-Transport-management-System/blob/main/Hardware.png))
+![Hardware Diagram](Hardware.png)
 A comprehensive IoT solution to enhance road safety, prevent accidents, reduce harassment cases, and modernize transport management.
 
 ## Key Features
@@ -54,3 +54,9 @@ A comprehensive IoT solution to enhance road safety, prevent accidents, reduce h
 - [updating]
 
 ## License
+
+## Engineering context and validation
+
+Validate GPS accuracy, communications and alert behavior; not a certified safety system.
+
+[Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
