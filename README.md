@@ -60,3 +60,7 @@ A comprehensive IoT solution to enhance road safety, prevent accidents, reduce h
 Validate GPS accuracy, communications and alert behavior; not a certified safety system.
 
 [Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Proposed telemetry and reliability architecture
+
+Separate location acquisition, event processing, network transport and user-facing status. Define timestamp and location quality fields, offline buffering, reconnect and duplicate handling. Validate route data using synthetic or consented datasets and protect credentials and location history.
